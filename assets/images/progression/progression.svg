@@ -1,0 +1,150 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 1200" width="1400" height="1200" role="img" aria-labelledby="title description">
+<title id="title">My Path: Six Stages and Two Threads</title>
+<desc id="description">Six stages: Electrical and Computer Engineering, IST, Lisbon · 2009–2015: Signals, information theory and optimization. Quantitative Finance, PASS S.A., Lisbon · 2015–2016: Time series, risk and the Kalman filter. Machine Learning for Biometrics, Instituto de Telecomunicações · 2016–2017: Representations learned from noisy signals. MSc in Artificial Intelligence, Edinburgh · 2017–2018: Without knowledge of where to search, the search drifts to the boundary. Doctoral Research, Edinburgh · 2019–2023: Informative Covariance Functions and deflated acquisition. Health Insurance Automation, Future Healthcare, Lisbon · since 2024: Production AI, knowledge engineering, audits. Two threads join the stages, reasoning under uncertainty and making use of knowledge, and meet in the Data-to-Wisdom Epistemic Architecture for AI (2026), which leads to the research, Bayesian Optimization Is Rarely Fully Bayesian (2026), and to the engineering, Spec-Driven Development with Human-in-the-Loop Learning.</desc>
+<defs>
+<marker id="ah" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L10,5 L0,10 z" fill="#8A94A6"/></marker>
+<marker id="ahb" markerWidth="16" markerHeight="16" refX="4" refY="8" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L16,8 L0,16 z" fill="#2F78D0"/></marker>
+<marker id="ahy" markerWidth="16" markerHeight="16" refX="4" refY="8" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L16,8 L0,16 z" fill="#B8860B"/></marker>
+<marker id="ahp" markerWidth="14" markerHeight="14" refX="4" refY="7" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L14,7 L0,14 z" fill="#5B3E96"/></marker>
+<style>
+text { font-family: Charter, Georgia, serif; fill: #161C2C; }
+.title { font-family: Georgia, serif; font-size: 42px; font-weight: bold; fill: #17325A; }
+.subtitle { font-family: Georgia, serif; font-size: 24px; font-style: italic; fill: #2F78D0; }
+.h2 { font-family: Georgia, serif; font-size: 26px; font-weight: bold; fill: #5B3E96; }
+.h3 { font-family: Georgia, serif; font-size: 21px; font-weight: bold; fill: #17325A; }
+.num { font-family: Georgia, serif; font-size: 18px; font-weight: bold; fill: #17325A; }
+.place { font-size: 15px; font-style: italic; fill: #4A5568; }
+.body { font-size: 17px; fill: #161C2C; }
+.body2 { font-size: 18px; font-style: italic; fill: #4A5568; }
+.tbody { font-size: 15px; fill: #161C2C; }
+.thread { font-family: Georgia, serif; font-size: 18px; font-weight: bold; letter-spacing: 1.5px; fill: #17325A; }
+.label_b { font-family: Georgia, serif; font-size: 16px; font-weight: bold; letter-spacing: 2px; fill: #1F68B5; }
+.label_g { font-family: Georgia, serif; font-size: 16px; font-weight: bold; letter-spacing: 2px; fill: #2E8B2E; }
+.credit { font-size: 14px; fill: #8A94A6; }
+.arrow { stroke: #8A94A6; stroke-width: 2.5; fill: none; }
+</style></defs>
+<rect width="1400" height="1200" fill="#FFFFFF"/>
+<text x="700.0" y="64.0" class="title" text-anchor="middle">My Path: Six Stages and Two Threads</text>
+<text x="700.0" y="104.0" class="subtitle" text-anchor="middle">What each stage taught, and where the two threads meet</text>
+<rect x="40.0" y="140.0" width="205.0" height="250.0" rx="16" fill="#D8E8F8" stroke="#1F68B5" stroke-width="2.5"/>
+<circle cx="142.5" cy="140" r="17" fill="#FFFFFF" stroke="#1F68B5" stroke-width="2.5"/>
+<text x="142.5" y="146.0" class="num" text-anchor="middle">1</text>
+<text x="142.5" y="186.0" class="h3" text-anchor="middle">Electrical and</text>
+<text x="142.5" y="212.0" class="h3" text-anchor="middle">Computer</text>
+<text x="142.5" y="238.0" class="h3" text-anchor="middle">Engineering</text>
+<text x="142.5" y="270.0" class="place" text-anchor="middle">IST, Lisbon · 2009–2015</text>
+<text x="142.5" y="306.0" class="body" text-anchor="middle">Signals, information</text>
+<text x="142.5" y="328.0" class="body" text-anchor="middle">theory and</text>
+<text x="142.5" y="350.0" class="body" text-anchor="middle">optimization</text>
+<path d="M248.0,265.0 L259.0,265.0" class="arrow" marker-end="url(#ah)"/>
+<rect x="263.0" y="140.0" width="205.0" height="250.0" rx="16" fill="#FBE9C0" stroke="#D69A1C" stroke-width="2.5"/>
+<circle cx="365.5" cy="140" r="17" fill="#FFFFFF" stroke="#D69A1C" stroke-width="2.5"/>
+<text x="365.5" y="146.0" class="num" text-anchor="middle">2</text>
+<text x="365.5" y="186.0" class="h3" text-anchor="middle">Quantitative</text>
+<text x="365.5" y="212.0" class="h3" text-anchor="middle">Finance</text>
+<text x="365.5" y="244.0" class="place" text-anchor="middle">PASS S.A., Lisbon ·</text>
+<text x="365.5" y="264.0" class="place" text-anchor="middle">2015–2016</text>
+<text x="365.5" y="300.0" class="body" text-anchor="middle">Time series, risk and</text>
+<text x="365.5" y="322.0" class="body" text-anchor="middle">the Kalman filter</text>
+<path d="M471.0,265.0 L482.0,265.0" class="arrow" marker-end="url(#ah)"/>
+<rect x="486.0" y="140.0" width="205.0" height="250.0" rx="16" fill="#DCEFD6" stroke="#2E8B2E" stroke-width="2.5"/>
+<circle cx="588.5" cy="140" r="17" fill="#FFFFFF" stroke="#2E8B2E" stroke-width="2.5"/>
+<text x="588.5" y="146.0" class="num" text-anchor="middle">3</text>
+<text x="588.5" y="186.0" class="h3" text-anchor="middle">Machine Learning</text>
+<text x="588.5" y="212.0" class="h3" text-anchor="middle">for Biometrics</text>
+<text x="588.5" y="244.0" class="place" text-anchor="middle">Instituto de</text>
+<text x="588.5" y="264.0" class="place" text-anchor="middle">Telecomunicações ·</text>
+<text x="588.5" y="284.0" class="place" text-anchor="middle">2016–2017</text>
+<text x="588.5" y="320.0" class="body" text-anchor="middle">Representations</text>
+<text x="588.5" y="342.0" class="body" text-anchor="middle">learned from noisy</text>
+<text x="588.5" y="364.0" class="body" text-anchor="middle">signals</text>
+<path d="M694.0,265.0 L705.0,265.0" class="arrow" marker-end="url(#ah)"/>
+<rect x="709.0" y="140.0" width="205.0" height="250.0" rx="16" fill="#E6DCF2" stroke="#5B3E96" stroke-width="2.5"/>
+<circle cx="811.5" cy="140" r="17" fill="#FFFFFF" stroke="#5B3E96" stroke-width="2.5"/>
+<text x="811.5" y="146.0" class="num" text-anchor="middle">4</text>
+<text x="811.5" y="186.0" class="h3" text-anchor="middle">MSc in</text>
+<text x="811.5" y="212.0" class="h3" text-anchor="middle">Artificial</text>
+<text x="811.5" y="238.0" class="h3" text-anchor="middle">Intelligence</text>
+<text x="811.5" y="270.0" class="place" text-anchor="middle">Edinburgh · 2017–2018</text>
+<text x="811.5" y="306.0" class="body" text-anchor="middle">Without knowledge of</text>
+<text x="811.5" y="328.0" class="body" text-anchor="middle">where to search, the</text>
+<text x="811.5" y="350.0" class="body" text-anchor="middle">search drifts to the</text>
+<text x="811.5" y="372.0" class="body" text-anchor="middle">boundary</text>
+<path d="M917.0,265.0 L928.0,265.0" class="arrow" marker-end="url(#ah)"/>
+<rect x="932.0" y="140.0" width="205.0" height="250.0" rx="16" fill="#F7D3D7" stroke="#C0283A" stroke-width="2.5"/>
+<circle cx="1034.5" cy="140" r="17" fill="#FFFFFF" stroke="#C0283A" stroke-width="2.5"/>
+<text x="1034.5" y="146.0" class="num" text-anchor="middle">5</text>
+<text x="1034.5" y="186.0" class="h3" text-anchor="middle">Doctoral</text>
+<text x="1034.5" y="212.0" class="h3" text-anchor="middle">Research</text>
+<text x="1034.5" y="244.0" class="place" text-anchor="middle">Edinburgh · 2019–2023</text>
+<text x="1034.5" y="280.0" class="body" text-anchor="middle">Informative Covariance</text>
+<text x="1034.5" y="302.0" class="body" text-anchor="middle">Functions and deflated</text>
+<text x="1034.5" y="324.0" class="body" text-anchor="middle">acquisition</text>
+<path d="M1140.0,265.0 L1151.0,265.0" class="arrow" marker-end="url(#ah)"/>
+<rect x="1155.0" y="140.0" width="205.0" height="250.0" rx="16" fill="#D5EFEC" stroke="#1F8A7E" stroke-width="2.5"/>
+<circle cx="1257.5" cy="140" r="17" fill="#FFFFFF" stroke="#1F8A7E" stroke-width="2.5"/>
+<text x="1257.5" y="146.0" class="num" text-anchor="middle">6</text>
+<text x="1257.5" y="186.0" class="h3" text-anchor="middle">Health Insurance</text>
+<text x="1257.5" y="212.0" class="h3" text-anchor="middle">Automation</text>
+<text x="1257.5" y="244.0" class="place" text-anchor="middle">Future Healthcare,</text>
+<text x="1257.5" y="264.0" class="place" text-anchor="middle">Lisbon · since 2024</text>
+<text x="1257.5" y="300.0" class="body" text-anchor="middle">Production AI,</text>
+<text x="1257.5" y="322.0" class="body" text-anchor="middle">knowledge engineering,</text>
+<text x="1257.5" y="344.0" class="body" text-anchor="middle">audits</text>
+<text x="40.0" y="440.0" class="thread" text-anchor="start">REASONING UNDER UNCERTAINTY</text>
+<path d="M40,470 L1374,470 Q1386,470 1386,482 L1386,824 Q1386,836 1374,836 L1314,836" fill="none" stroke="#2F78D0" stroke-width="4" stroke-linecap="round" marker-end="url(#ahb)"/>
+<circle cx="142.5" cy="470" r="9" fill="#E7F0FB" stroke="#2F78D0" stroke-width="3"/>
+<text x="142.5" y="502.0" class="tbody" text-anchor="middle">Information measured</text>
+<circle cx="365.5" cy="470" r="9" fill="#E7F0FB" stroke="#2F78D0" stroke-width="3"/>
+<text x="365.5" y="502.0" class="tbody" text-anchor="middle">Bayes at each</text>
+<text x="365.5" y="522.0" class="tbody" text-anchor="middle">measurement</text>
+<circle cx="588.5" cy="470" r="9" fill="#E7F0FB" stroke="#2F78D0" stroke-width="3"/>
+<text x="588.5" y="502.0" class="tbody" text-anchor="middle">Hidden states from</text>
+<text x="588.5" y="522.0" class="tbody" text-anchor="middle">noisy signals</text>
+<circle cx="811.5" cy="470" r="9" fill="#E7F0FB" stroke="#2F78D0" stroke-width="3"/>
+<text x="811.5" y="502.0" class="tbody" text-anchor="middle">Beliefs revised by</text>
+<text x="811.5" y="522.0" class="tbody" text-anchor="middle">evidence</text>
+<circle cx="1034.5" cy="470" r="9" fill="#E7F0FB" stroke="#2F78D0" stroke-width="3"/>
+<text x="1034.5" y="502.0" class="tbody" text-anchor="middle">Where to evaluate next</text>
+<circle cx="1257.5" cy="470" r="9" fill="#E7F0FB" stroke="#2F78D0" stroke-width="3"/>
+<text x="1257.5" y="502.0" class="tbody" text-anchor="middle">Decisions under</text>
+<text x="1257.5" y="522.0" class="tbody" text-anchor="middle">uncertainty in systems</text>
+<text x="40.0" y="580.0" class="thread" text-anchor="start">MAKING USE OF KNOWLEDGE</text>
+<path d="M40,610 L1358,610 Q1370,610 1370,622 L1370,792 Q1370,804 1358,804 L1314,804" fill="none" stroke="#B8860B" stroke-width="4" stroke-linecap="round" marker-end="url(#ahy)"/>
+<circle cx="142.5" cy="610" r="9" fill="#FDF5E1" stroke="#B8860B" stroke-width="3"/>
+<text x="142.5" y="642.0" class="tbody" text-anchor="middle">Common ground</text>
+<circle cx="365.5" cy="610" r="9" fill="#FDF5E1" stroke="#B8860B" stroke-width="3"/>
+<text x="365.5" y="642.0" class="tbody" text-anchor="middle">From data to decisions</text>
+<circle cx="588.5" cy="610" r="9" fill="#FDF5E1" stroke="#B8860B" stroke-width="3"/>
+<text x="588.5" y="642.0" class="tbody" text-anchor="middle">Representations</text>
+<text x="588.5" y="662.0" class="tbody" text-anchor="middle">learned from data</text>
+<circle cx="811.5" cy="610" r="9" fill="#FDF5E1" stroke="#B8860B" stroke-width="3"/>
+<text x="811.5" y="642.0" class="tbody" text-anchor="middle">The missing knowledge</text>
+<text x="811.5" y="662.0" class="tbody" text-anchor="middle">of where to search</text>
+<circle cx="1034.5" cy="610" r="9" fill="#FDF5E1" stroke="#B8860B" stroke-width="3"/>
+<text x="1034.5" y="642.0" class="tbody" text-anchor="middle">Prior knowledge in the</text>
+<text x="1034.5" y="662.0" class="tbody" text-anchor="middle">covariance</text>
+<circle cx="1257.5" cy="610" r="9" fill="#FDF5E1" stroke="#B8860B" stroke-width="3"/>
+<text x="1257.5" y="642.0" class="tbody" text-anchor="middle">Expert knowledge made</text>
+<text x="1257.5" y="662.0" class="tbody" text-anchor="middle">explicit</text>
+<text x="700.0" y="752.0" class="thread" text-anchor="middle">WHERE THE THREADS MEET</text>
+<rect x="100.0" y="774.0" width="1200.0" height="96.0" rx="16" fill="#F3EDF9" stroke="#5B3E96" stroke-width="2.5"/>
+<text x="700.0" y="814.0" class="h2" text-anchor="middle">Data-to-Wisdom Epistemic Architecture for AI (2026)</text>
+<text x="700.0" y="846.0" class="body2" text-anchor="middle">Data, Information, Knowledge, Understanding and Wisdom, as five functions of AI systems</text>
+<rect x="100.0" y="904.0" width="585.0" height="230.0" rx="16" fill="#E7F0FB" stroke="#1F68B5" stroke-width="2.5"/>
+<text x="392.5" y="944.0" class="label_b" text-anchor="middle">RESEARCH</text>
+<text x="392.5" y="982.0" class="h3" text-anchor="middle">Bayesian Optimization Is Rarely Fully</text>
+<text x="392.5" y="1008.0" class="h3" text-anchor="middle">Bayesian (2026)</text>
+<text x="392.5" y="1046.0" class="body" text-anchor="middle">Bayesian optimization through the epistemic architecture:</text>
+<text x="392.5" y="1070.0" class="body" text-anchor="middle">prior context in the model, Informative Covariance Functions</text>
+<text x="392.5" y="1094.0" class="body" text-anchor="middle">generalized, pitfalls of research practice</text>
+<rect x="715.0" y="904.0" width="585.0" height="230.0" rx="16" fill="#EAF6E6" stroke="#2E8B2E" stroke-width="2.5"/>
+<text x="1007.5" y="944.0" class="label_g" text-anchor="middle">ENGINEERING</text>
+<text x="1007.5" y="982.0" class="h3" text-anchor="middle">Spec-Driven Development with</text>
+<text x="1007.5" y="1008.0" class="h3" text-anchor="middle">Human-in-the-Loop Learning</text>
+<text x="1007.5" y="1046.0" class="body" text-anchor="middle">Tacit expertise made explicit as principles, procedures and</text>
+<text x="1007.5" y="1070.0" class="body" text-anchor="middle">specifications, and expert corrections become guidance and</text>
+<text x="1007.5" y="1094.0" class="body" text-anchor="middle">tests</text>
+<line x1="700.0" y1="870" x2="700.0" y2="904" stroke="#5B3E96" stroke-width="2.5"/>
+<text x="1360.0" y="1176.0" class="credit" text-anchor="end">Afonso Eduardo · CC BY 4.0</text>
+</svg>
