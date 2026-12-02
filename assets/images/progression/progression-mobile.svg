@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 2560" width="600" height="2560" role="img" aria-labelledby="title description">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 2584" width="600" height="2584" role="img" aria-labelledby="title description">
 <title id="title">Six Stages and Two Threads</title>
-<desc id="description">Six stages: BSc and MSc in Electrical and Computer Engineering, IST, Lisbon · 2009–2015: Signals, information theory and optimization. Quantitative Finance, PASS S.A., Lisbon · 2015–2016: Time series patterns, risk, Kalman filters and Black-Litterman portfolios: investors' prior knowledge in the portfolio. Machine Learning for Biometrics, Instituto de Telecomunicações · 2016–2017: Representations learned from noisy signals. MSc in Artificial Intelligence, Edinburgh · 2017–2018: Formal Bayesian statistics and Machine Learning, internalized. Doctoral Research, Edinburgh · 2019–2023: Sequential decisions under uncertainty: efficient optimization and active learning, informative models and decisions about where to search. Health Insurance Automation, Future Healthcare, Lisbon · since 2024: Production AI, knowledge engineering, audits. Two threads join the stages, reasoning under uncertainty and making use of knowledge, and meet in the Data-to-Wisdom Epistemic Architecture for AI (2026), which leads to the research, Bayesian Optimization Is Rarely Fully Bayesian (2026), and to the engineering, Spec-Driven Development with Human-in-the-Loop Learning.</desc>
+<desc id="description">Six stages: BSc and MSc in Electrical and Computer Engineering, IST, Lisbon · 2009–2015: Systems design, signals, information theory and optimization. Quantitative Finance, PASS S.A., Lisbon · 2015–2016: Time series patterns, risk, Kalman filters and Black-Litterman portfolios: investors' prior knowledge in the portfolio. Machine Learning for Biometrics, Instituto de Telecomunicações · 2016–2017: Representations learned from noisy signals. MSc in Artificial Intelligence, Edinburgh · 2017–2018: Formal Bayesian statistics and Machine Learning, internalized. Doctoral Research, Edinburgh · 2019–2023: Sequential decisions under uncertainty: efficient optimization and active learning, informative models and decisions about where to search. Health Insurance Automation, Future Healthcare, Lisbon · since 2024: Production AI, knowledge engineering, audits. Two threads join the stages, reasoning under uncertainty and making use of knowledge, and meet in the Data-to-Wisdom Epistemic Architecture for AI (2026), which leads to the research, Bayesian Optimization Is Rarely Fully Bayesian (2026), and to the engineering, Spec-Driven Development with Human-in-the-Loop Learning.</desc>
 <defs>
 <marker id="ah" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L10,5 L0,10 z" fill="#8A94A6"/></marker>
 <marker id="ahb" markerWidth="16" markerHeight="16" refX="4" refY="8" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L16,8 L0,16 z" fill="#2F78D0"/></marker>
@@ -25,137 +25,138 @@ text { font-family: Charter, Georgia, serif; fill: #161C2C; }
 .credit { font-size: 14px; fill: #8A94A6; }
 .arrow { stroke: #8A94A6; stroke-width: 2.5; fill: none; }
 </style></defs>
-<rect width="600" height="2560" fill="#FFFFFF"/>
+<rect width="600" height="2584" fill="#FFFFFF"/>
 <text x="300.0" y="48.0" class="title" text-anchor="middle">Six Stages and Two Threads</text>
 <text x="300.0" y="82.0" class="subtitle" text-anchor="middle">The lesson of each stage, and the meeting point</text>
 <text x="300.0" y="108.0" class="subtitle" text-anchor="middle">of the two threads</text>
 <text x="46.0" y="148.0" class="thread_u" text-anchor="start">REASONING UNDER UNCERTAINTY</text>
 <text x="554.0" y="170.0" class="thread_k" text-anchor="end">MAKING USE OF KNOWLEDGE</text>
-<rect x="46.0" y="220.0" width="508.0" height="215.0" rx="16" fill="#D8E8F8" stroke="#1F68B5" stroke-width="2.5"/>
+<rect x="46.0" y="220.0" width="508.0" height="239.0" rx="16" fill="#D8E8F8" stroke="#1F68B5" stroke-width="2.5"/>
 <circle cx="74" cy="250" r="17" fill="#FFFFFF" stroke="#1F68B5" stroke-width="2.5"/>
 <text x="74.0" y="256.0" class="num" text-anchor="middle">1</text>
 <text x="100.0" y="258.0" class="h3" text-anchor="start">BSc and MSc in Electrical and</text>
 <text x="100.0" y="285.0" class="h3" text-anchor="start">Computer Engineering</text>
 <text x="100.0" y="314.0" class="place" text-anchor="start">IST, Lisbon · 2009–2015</text>
-<text x="100.0" y="345.0" class="body" text-anchor="start">Signals, information theory and optimization</text>
-<text x="120.0" y="383.0" class="tbody" text-anchor="start">Information as reduced uncertainty</text>
-<text x="120.0" y="409.0" class="tbody" text-anchor="start">Shared knowledge to communicate</text>
-<circle cx="106" cy="377" r="6" fill="#E7F0FB" stroke="#2F78D0" stroke-width="2.5"/>
-<line x1="20" y1="377" x2="46" y2="377" stroke="#2F78D0" stroke-width="2" stroke-dasharray="4 4"/>
-<circle cx="106" cy="403" r="6" fill="#FDF5E1" stroke="#B8860B" stroke-width="2.5"/>
-<line x1="580" y1="403" x2="554" y2="403" stroke="#B8860B" stroke-width="2" stroke-dasharray="4 4"/>
-<path d="M300.0,438 L300.0,461" class="arrow" marker-end="url(#ah)"/>
-<rect x="46.0" y="465.0" width="508.0" height="236.0" rx="16" fill="#FBE9C0" stroke="#D69A1C" stroke-width="2.5"/>
-<circle cx="74" cy="495" r="17" fill="#FFFFFF" stroke="#D69A1C" stroke-width="2.5"/>
-<text x="74.0" y="501.0" class="num" text-anchor="middle">2</text>
-<text x="100.0" y="503.0" class="h3" text-anchor="start">Quantitative Finance</text>
-<text x="100.0" y="532.0" class="place" text-anchor="start">PASS S.A., Lisbon · 2015–2016</text>
-<text x="100.0" y="563.0" class="body" text-anchor="start">Time series patterns, risk, Kalman filters</text>
-<text x="100.0" y="587.0" class="body" text-anchor="start">and Black-Litterman portfolios: investors'</text>
-<text x="100.0" y="611.0" class="body" text-anchor="start">prior knowledge in the portfolio</text>
-<text x="120.0" y="649.0" class="tbody" text-anchor="start">Bayes at each measurement</text>
-<text x="120.0" y="675.0" class="tbody" text-anchor="start">From data and knowledge to decisions</text>
-<circle cx="106" cy="643" r="6" fill="#E7F0FB" stroke="#2F78D0" stroke-width="2.5"/>
-<line x1="20" y1="643" x2="46" y2="643" stroke="#2F78D0" stroke-width="2" stroke-dasharray="4 4"/>
-<circle cx="106" cy="669" r="6" fill="#FDF5E1" stroke="#B8860B" stroke-width="2.5"/>
-<line x1="580" y1="669" x2="554" y2="669" stroke="#B8860B" stroke-width="2" stroke-dasharray="4 4"/>
-<path d="M300.0,704 L300.0,727" class="arrow" marker-end="url(#ah)"/>
-<rect x="46.0" y="731.0" width="508.0" height="215.0" rx="16" fill="#DCEFD6" stroke="#2E8B2E" stroke-width="2.5"/>
-<circle cx="74" cy="761" r="17" fill="#FFFFFF" stroke="#2E8B2E" stroke-width="2.5"/>
-<text x="74.0" y="767.0" class="num" text-anchor="middle">3</text>
-<text x="100.0" y="769.0" class="h3" text-anchor="start">Machine Learning for</text>
-<text x="100.0" y="796.0" class="h3" text-anchor="start">Biometrics</text>
-<text x="100.0" y="825.0" class="place" text-anchor="start">Instituto de Telecomunicações · 2016–2017</text>
-<text x="100.0" y="856.0" class="body" text-anchor="start">Representations learned from noisy signals</text>
-<text x="120.0" y="894.0" class="tbody" text-anchor="start">Hidden states from noisy signals</text>
-<text x="120.0" y="920.0" class="tbody" text-anchor="start">Representations learned from data</text>
-<circle cx="106" cy="888" r="6" fill="#E7F0FB" stroke="#2F78D0" stroke-width="2.5"/>
-<line x1="20" y1="888" x2="46" y2="888" stroke="#2F78D0" stroke-width="2" stroke-dasharray="4 4"/>
-<circle cx="106" cy="914" r="6" fill="#FDF5E1" stroke="#B8860B" stroke-width="2.5"/>
-<line x1="580" y1="914" x2="554" y2="914" stroke="#B8860B" stroke-width="2" stroke-dasharray="4 4"/>
-<path d="M300.0,949 L300.0,972" class="arrow" marker-end="url(#ah)"/>
-<rect x="46.0" y="976.0" width="508.0" height="234.0" rx="16" fill="#E6DCF2" stroke="#5B3E96" stroke-width="2.5"/>
-<circle cx="74" cy="1006" r="17" fill="#FFFFFF" stroke="#5B3E96" stroke-width="2.5"/>
-<text x="74.0" y="1012.0" class="num" text-anchor="middle">4</text>
-<text x="100.0" y="1014.0" class="h3" text-anchor="start">MSc in Artificial Intelligence</text>
-<text x="100.0" y="1043.0" class="place" text-anchor="start">Edinburgh · 2017–2018</text>
-<text x="100.0" y="1074.0" class="body" text-anchor="start">Formal Bayesian statistics and Machine</text>
-<text x="100.0" y="1098.0" class="body" text-anchor="start">Learning, internalized</text>
-<text x="120.0" y="1136.0" class="tbody" text-anchor="start">Beliefs revised by evidence</text>
-<text x="120.0" y="1162.0" class="tbody" text-anchor="start">Prior knowledge formalized in the</text>
-<text x="120.0" y="1184.0" class="tbody" text-anchor="start">Bayesian model</text>
-<circle cx="106" cy="1130" r="6" fill="#E7F0FB" stroke="#2F78D0" stroke-width="2.5"/>
-<line x1="20" y1="1130" x2="46" y2="1130" stroke="#2F78D0" stroke-width="2" stroke-dasharray="4 4"/>
-<circle cx="106" cy="1156" r="6" fill="#FDF5E1" stroke="#B8860B" stroke-width="2.5"/>
-<line x1="580" y1="1156" x2="554" y2="1156" stroke="#B8860B" stroke-width="2" stroke-dasharray="4 4"/>
-<path d="M300.0,1213 L300.0,1236" class="arrow" marker-end="url(#ah)"/>
-<rect x="46.0" y="1240.0" width="508.0" height="282.0" rx="16" fill="#F7D3D7" stroke="#C0283A" stroke-width="2.5"/>
-<circle cx="74" cy="1270" r="17" fill="#FFFFFF" stroke="#C0283A" stroke-width="2.5"/>
-<text x="74.0" y="1276.0" class="num" text-anchor="middle">5</text>
-<text x="100.0" y="1278.0" class="h3" text-anchor="start">Doctoral Research</text>
-<text x="100.0" y="1307.0" class="place" text-anchor="start">Edinburgh · 2019–2023</text>
-<text x="100.0" y="1338.0" class="body" text-anchor="start">Sequential decisions under uncertainty:</text>
-<text x="100.0" y="1362.0" class="body" text-anchor="start">efficient optimization and active learning,</text>
-<text x="100.0" y="1386.0" class="body" text-anchor="start">informative models and decisions about where</text>
-<text x="100.0" y="1410.0" class="body" text-anchor="start">to search</text>
-<text x="120.0" y="1448.0" class="tbody" text-anchor="start">Where to evaluate next</text>
-<text x="120.0" y="1474.0" class="tbody" text-anchor="start">Prior knowledge in the covariance of the</text>
-<text x="120.0" y="1496.0" class="tbody" text-anchor="start">surrogate model</text>
-<circle cx="106" cy="1442" r="6" fill="#E7F0FB" stroke="#2F78D0" stroke-width="2.5"/>
-<line x1="20" y1="1442" x2="46" y2="1442" stroke="#2F78D0" stroke-width="2" stroke-dasharray="4 4"/>
-<circle cx="106" cy="1468" r="6" fill="#FDF5E1" stroke="#B8860B" stroke-width="2.5"/>
-<line x1="580" y1="1468" x2="554" y2="1468" stroke="#B8860B" stroke-width="2" stroke-dasharray="4 4"/>
-<path d="M300.0,1525 L300.0,1548" class="arrow" marker-end="url(#ah)"/>
-<rect x="46.0" y="1552.0" width="508.0" height="188.0" rx="16" fill="#D5EFEC" stroke="#1F8A7E" stroke-width="2.5"/>
-<circle cx="74" cy="1582" r="17" fill="#FFFFFF" stroke="#1F8A7E" stroke-width="2.5"/>
-<text x="74.0" y="1588.0" class="num" text-anchor="middle">6</text>
-<text x="100.0" y="1590.0" class="h3" text-anchor="start">Health Insurance Automation</text>
-<text x="100.0" y="1619.0" class="place" text-anchor="start">Future Healthcare, Lisbon · since 2024</text>
-<text x="100.0" y="1650.0" class="body" text-anchor="start">Production AI, knowledge engineering, audits</text>
-<text x="120.0" y="1688.0" class="tbody" text-anchor="start">Decisions under uncertainty in systems</text>
-<text x="120.0" y="1714.0" class="tbody" text-anchor="start">Expert knowledge made explicit</text>
-<circle cx="106" cy="1682" r="6" fill="#E7F0FB" stroke="#2F78D0" stroke-width="2.5"/>
-<line x1="20" y1="1682" x2="46" y2="1682" stroke="#2F78D0" stroke-width="2" stroke-dasharray="4 4"/>
-<circle cx="106" cy="1708" r="6" fill="#FDF5E1" stroke="#B8860B" stroke-width="2.5"/>
-<line x1="580" y1="1708" x2="554" y2="1708" stroke="#B8860B" stroke-width="2" stroke-dasharray="4 4"/>
-<text x="300.0" y="1792.0" class="thread" text-anchor="middle">MEETING POINT OF THE THREADS</text>
-<rect x="60.0" y="1814.0" width="480.0" height="152.0" rx="16" fill="#F3EDF9" stroke="#5B3E96" stroke-width="2.5"/>
-<text x="300.0" y="1852.0" class="h2" text-anchor="middle">Data-to-Wisdom Epistemic</text>
-<text x="300.0" y="1882.0" class="h2" text-anchor="middle">Architecture for AI (2026)</text>
-<text x="300.0" y="1914.0" class="body2" text-anchor="middle">Data, Information, Knowledge, Understanding and</text>
-<text x="300.0" y="1938.0" class="body2" text-anchor="middle">Wisdom, as five functions of AI systems</text>
-<path d="M20,184 L20,1866.0 Q20,1878.0 32,1878.0 L46,1878.0" fill="none" stroke="#2F78D0" stroke-width="4" stroke-linecap="round" marker-end="url(#ahb)"/>
-<path d="M580,184 L580,1890.0 Q580,1902.0 568,1902.0 L554,1902.0" fill="none" stroke="#B8860B" stroke-width="4" stroke-linecap="round" marker-end="url(#ahy)"/>
-<circle cx="20" cy="377" r="7" fill="#E7F0FB" stroke="#2F78D0" stroke-width="3"/>
-<circle cx="580" cy="403" r="7" fill="#FDF5E1" stroke="#B8860B" stroke-width="3"/>
-<circle cx="20" cy="643" r="7" fill="#E7F0FB" stroke="#2F78D0" stroke-width="3"/>
-<circle cx="580" cy="669" r="7" fill="#FDF5E1" stroke="#B8860B" stroke-width="3"/>
-<circle cx="20" cy="888" r="7" fill="#E7F0FB" stroke="#2F78D0" stroke-width="3"/>
-<circle cx="580" cy="914" r="7" fill="#FDF5E1" stroke="#B8860B" stroke-width="3"/>
-<circle cx="20" cy="1130" r="7" fill="#E7F0FB" stroke="#2F78D0" stroke-width="3"/>
-<circle cx="580" cy="1156" r="7" fill="#FDF5E1" stroke="#B8860B" stroke-width="3"/>
-<circle cx="20" cy="1442" r="7" fill="#E7F0FB" stroke="#2F78D0" stroke-width="3"/>
-<circle cx="580" cy="1468" r="7" fill="#FDF5E1" stroke="#B8860B" stroke-width="3"/>
-<circle cx="20" cy="1682" r="7" fill="#E7F0FB" stroke="#2F78D0" stroke-width="3"/>
-<circle cx="580" cy="1708" r="7" fill="#FDF5E1" stroke="#B8860B" stroke-width="3"/>
-<rect x="106.0" y="2000.0" width="434.0" height="258.0" rx="16" fill="#E7F0FB" stroke="#1F68B5" stroke-width="2.5"/>
-<text x="323.0" y="2034.0" class="label_b" text-anchor="middle">RESEARCH</text>
-<text x="323.0" y="2070.0" class="h3" text-anchor="middle">Bayesian Optimization Is Rarely</text>
-<text x="323.0" y="2097.0" class="h3" text-anchor="middle">Fully Bayesian (2026)</text>
-<text x="323.0" y="2132.0" class="body" text-anchor="middle">Bayesian optimization through the</text>
-<text x="323.0" y="2156.0" class="body" text-anchor="middle">epistemic architecture: prior context in</text>
-<text x="323.0" y="2180.0" class="body" text-anchor="middle">the model, Informative Covariance</text>
-<text x="323.0" y="2204.0" class="body" text-anchor="middle">Functions generalized, pitfalls of</text>
-<text x="323.0" y="2228.0" class="body" text-anchor="middle">research practice</text>
-<rect x="106.0" y="2282.0" width="434.0" height="234.0" rx="16" fill="#EAF6E6" stroke="#2E8B2E" stroke-width="2.5"/>
-<text x="323.0" y="2316.0" class="label_g" text-anchor="middle">ENGINEERING</text>
-<text x="323.0" y="2352.0" class="h3" text-anchor="middle">Spec-Driven Development with</text>
-<text x="323.0" y="2379.0" class="h3" text-anchor="middle">Human-in-the-Loop Learning</text>
-<text x="323.0" y="2414.0" class="body" text-anchor="middle">Tacit expertise made explicit as</text>
-<text x="323.0" y="2438.0" class="body" text-anchor="middle">principles, procedures and specifications,</text>
-<text x="323.0" y="2462.0" class="body" text-anchor="middle">and expert corrections become guidance and</text>
-<text x="323.0" y="2486.0" class="body" text-anchor="middle">tests</text>
-<path d="M80,1966 L80,2389.0 Q80,2399.0 90,2399.0 L92,2399.0" fill="none" stroke="#5B3E96" stroke-width="2.5" marker-end="url(#ahp)"/>
-<path d="M80,2129.0 L92,2129.0" fill="none" stroke="#5B3E96" stroke-width="2.5" marker-end="url(#ahp)"/>
-<text x="580.0" y="2544.0" class="credit" text-anchor="end">Afonso Eduardo · CC BY 4.0</text>
+<text x="100.0" y="345.0" class="body" text-anchor="start">Systems design, signals, information theory</text>
+<text x="100.0" y="369.0" class="body" text-anchor="start">and optimization</text>
+<text x="120.0" y="407.0" class="tbody" text-anchor="start">Information as reduced uncertainty</text>
+<text x="120.0" y="433.0" class="tbody" text-anchor="start">Shared knowledge to communicate</text>
+<circle cx="106" cy="401" r="6" fill="#E7F0FB" stroke="#2F78D0" stroke-width="2.5"/>
+<line x1="20" y1="401" x2="46" y2="401" stroke="#2F78D0" stroke-width="2" stroke-dasharray="4 4"/>
+<circle cx="106" cy="427" r="6" fill="#FDF5E1" stroke="#B8860B" stroke-width="2.5"/>
+<line x1="580" y1="427" x2="554" y2="427" stroke="#B8860B" stroke-width="2" stroke-dasharray="4 4"/>
+<path d="M300.0,462 L300.0,485" class="arrow" marker-end="url(#ah)"/>
+<rect x="46.0" y="489.0" width="508.0" height="236.0" rx="16" fill="#FBE9C0" stroke="#D69A1C" stroke-width="2.5"/>
+<circle cx="74" cy="519" r="17" fill="#FFFFFF" stroke="#D69A1C" stroke-width="2.5"/>
+<text x="74.0" y="525.0" class="num" text-anchor="middle">2</text>
+<text x="100.0" y="527.0" class="h3" text-anchor="start">Quantitative Finance</text>
+<text x="100.0" y="556.0" class="place" text-anchor="start">PASS S.A., Lisbon · 2015–2016</text>
+<text x="100.0" y="587.0" class="body" text-anchor="start">Time series patterns, risk, Kalman filters</text>
+<text x="100.0" y="611.0" class="body" text-anchor="start">and Black-Litterman portfolios: investors'</text>
+<text x="100.0" y="635.0" class="body" text-anchor="start">prior knowledge in the portfolio</text>
+<text x="120.0" y="673.0" class="tbody" text-anchor="start">Bayes at each measurement</text>
+<text x="120.0" y="699.0" class="tbody" text-anchor="start">From data and knowledge to decisions</text>
+<circle cx="106" cy="667" r="6" fill="#E7F0FB" stroke="#2F78D0" stroke-width="2.5"/>
+<line x1="20" y1="667" x2="46" y2="667" stroke="#2F78D0" stroke-width="2" stroke-dasharray="4 4"/>
+<circle cx="106" cy="693" r="6" fill="#FDF5E1" stroke="#B8860B" stroke-width="2.5"/>
+<line x1="580" y1="693" x2="554" y2="693" stroke="#B8860B" stroke-width="2" stroke-dasharray="4 4"/>
+<path d="M300.0,728 L300.0,751" class="arrow" marker-end="url(#ah)"/>
+<rect x="46.0" y="755.0" width="508.0" height="215.0" rx="16" fill="#DCEFD6" stroke="#2E8B2E" stroke-width="2.5"/>
+<circle cx="74" cy="785" r="17" fill="#FFFFFF" stroke="#2E8B2E" stroke-width="2.5"/>
+<text x="74.0" y="791.0" class="num" text-anchor="middle">3</text>
+<text x="100.0" y="793.0" class="h3" text-anchor="start">Machine Learning for</text>
+<text x="100.0" y="820.0" class="h3" text-anchor="start">Biometrics</text>
+<text x="100.0" y="849.0" class="place" text-anchor="start">Instituto de Telecomunicações · 2016–2017</text>
+<text x="100.0" y="880.0" class="body" text-anchor="start">Representations learned from noisy signals</text>
+<text x="120.0" y="918.0" class="tbody" text-anchor="start">Hidden states from noisy signals</text>
+<text x="120.0" y="944.0" class="tbody" text-anchor="start">Representations learned from data</text>
+<circle cx="106" cy="912" r="6" fill="#E7F0FB" stroke="#2F78D0" stroke-width="2.5"/>
+<line x1="20" y1="912" x2="46" y2="912" stroke="#2F78D0" stroke-width="2" stroke-dasharray="4 4"/>
+<circle cx="106" cy="938" r="6" fill="#FDF5E1" stroke="#B8860B" stroke-width="2.5"/>
+<line x1="580" y1="938" x2="554" y2="938" stroke="#B8860B" stroke-width="2" stroke-dasharray="4 4"/>
+<path d="M300.0,973 L300.0,996" class="arrow" marker-end="url(#ah)"/>
+<rect x="46.0" y="1000.0" width="508.0" height="234.0" rx="16" fill="#E6DCF2" stroke="#5B3E96" stroke-width="2.5"/>
+<circle cx="74" cy="1030" r="17" fill="#FFFFFF" stroke="#5B3E96" stroke-width="2.5"/>
+<text x="74.0" y="1036.0" class="num" text-anchor="middle">4</text>
+<text x="100.0" y="1038.0" class="h3" text-anchor="start">MSc in Artificial Intelligence</text>
+<text x="100.0" y="1067.0" class="place" text-anchor="start">Edinburgh · 2017–2018</text>
+<text x="100.0" y="1098.0" class="body" text-anchor="start">Formal Bayesian statistics and Machine</text>
+<text x="100.0" y="1122.0" class="body" text-anchor="start">Learning, internalized</text>
+<text x="120.0" y="1160.0" class="tbody" text-anchor="start">Beliefs revised by evidence</text>
+<text x="120.0" y="1186.0" class="tbody" text-anchor="start">Prior knowledge formalized in the</text>
+<text x="120.0" y="1208.0" class="tbody" text-anchor="start">Bayesian model</text>
+<circle cx="106" cy="1154" r="6" fill="#E7F0FB" stroke="#2F78D0" stroke-width="2.5"/>
+<line x1="20" y1="1154" x2="46" y2="1154" stroke="#2F78D0" stroke-width="2" stroke-dasharray="4 4"/>
+<circle cx="106" cy="1180" r="6" fill="#FDF5E1" stroke="#B8860B" stroke-width="2.5"/>
+<line x1="580" y1="1180" x2="554" y2="1180" stroke="#B8860B" stroke-width="2" stroke-dasharray="4 4"/>
+<path d="M300.0,1237 L300.0,1260" class="arrow" marker-end="url(#ah)"/>
+<rect x="46.0" y="1264.0" width="508.0" height="282.0" rx="16" fill="#F7D3D7" stroke="#C0283A" stroke-width="2.5"/>
+<circle cx="74" cy="1294" r="17" fill="#FFFFFF" stroke="#C0283A" stroke-width="2.5"/>
+<text x="74.0" y="1300.0" class="num" text-anchor="middle">5</text>
+<text x="100.0" y="1302.0" class="h3" text-anchor="start">Doctoral Research</text>
+<text x="100.0" y="1331.0" class="place" text-anchor="start">Edinburgh · 2019–2023</text>
+<text x="100.0" y="1362.0" class="body" text-anchor="start">Sequential decisions under uncertainty:</text>
+<text x="100.0" y="1386.0" class="body" text-anchor="start">efficient optimization and active learning,</text>
+<text x="100.0" y="1410.0" class="body" text-anchor="start">informative models and decisions about where</text>
+<text x="100.0" y="1434.0" class="body" text-anchor="start">to search</text>
+<text x="120.0" y="1472.0" class="tbody" text-anchor="start">Where to evaluate next</text>
+<text x="120.0" y="1498.0" class="tbody" text-anchor="start">Prior knowledge in the covariance of the</text>
+<text x="120.0" y="1520.0" class="tbody" text-anchor="start">surrogate model</text>
+<circle cx="106" cy="1466" r="6" fill="#E7F0FB" stroke="#2F78D0" stroke-width="2.5"/>
+<line x1="20" y1="1466" x2="46" y2="1466" stroke="#2F78D0" stroke-width="2" stroke-dasharray="4 4"/>
+<circle cx="106" cy="1492" r="6" fill="#FDF5E1" stroke="#B8860B" stroke-width="2.5"/>
+<line x1="580" y1="1492" x2="554" y2="1492" stroke="#B8860B" stroke-width="2" stroke-dasharray="4 4"/>
+<path d="M300.0,1549 L300.0,1572" class="arrow" marker-end="url(#ah)"/>
+<rect x="46.0" y="1576.0" width="508.0" height="188.0" rx="16" fill="#D5EFEC" stroke="#1F8A7E" stroke-width="2.5"/>
+<circle cx="74" cy="1606" r="17" fill="#FFFFFF" stroke="#1F8A7E" stroke-width="2.5"/>
+<text x="74.0" y="1612.0" class="num" text-anchor="middle">6</text>
+<text x="100.0" y="1614.0" class="h3" text-anchor="start">Health Insurance Automation</text>
+<text x="100.0" y="1643.0" class="place" text-anchor="start">Future Healthcare, Lisbon · since 2024</text>
+<text x="100.0" y="1674.0" class="body" text-anchor="start">Production AI, knowledge engineering, audits</text>
+<text x="120.0" y="1712.0" class="tbody" text-anchor="start">Decisions under uncertainty in systems</text>
+<text x="120.0" y="1738.0" class="tbody" text-anchor="start">Expert knowledge made explicit</text>
+<circle cx="106" cy="1706" r="6" fill="#E7F0FB" stroke="#2F78D0" stroke-width="2.5"/>
+<line x1="20" y1="1706" x2="46" y2="1706" stroke="#2F78D0" stroke-width="2" stroke-dasharray="4 4"/>
+<circle cx="106" cy="1732" r="6" fill="#FDF5E1" stroke="#B8860B" stroke-width="2.5"/>
+<line x1="580" y1="1732" x2="554" y2="1732" stroke="#B8860B" stroke-width="2" stroke-dasharray="4 4"/>
+<text x="300.0" y="1816.0" class="thread" text-anchor="middle">MEETING POINT OF THE THREADS</text>
+<rect x="60.0" y="1838.0" width="480.0" height="152.0" rx="16" fill="#F3EDF9" stroke="#5B3E96" stroke-width="2.5"/>
+<text x="300.0" y="1876.0" class="h2" text-anchor="middle">Data-to-Wisdom Epistemic</text>
+<text x="300.0" y="1906.0" class="h2" text-anchor="middle">Architecture for AI (2026)</text>
+<text x="300.0" y="1938.0" class="body2" text-anchor="middle">Data, Information, Knowledge, Understanding and</text>
+<text x="300.0" y="1962.0" class="body2" text-anchor="middle">Wisdom, as five functions of AI systems</text>
+<path d="M20,184 L20,1890.0 Q20,1902.0 32,1902.0 L46,1902.0" fill="none" stroke="#2F78D0" stroke-width="4" stroke-linecap="round" marker-end="url(#ahb)"/>
+<path d="M580,184 L580,1914.0 Q580,1926.0 568,1926.0 L554,1926.0" fill="none" stroke="#B8860B" stroke-width="4" stroke-linecap="round" marker-end="url(#ahy)"/>
+<circle cx="20" cy="401" r="7" fill="#E7F0FB" stroke="#2F78D0" stroke-width="3"/>
+<circle cx="580" cy="427" r="7" fill="#FDF5E1" stroke="#B8860B" stroke-width="3"/>
+<circle cx="20" cy="667" r="7" fill="#E7F0FB" stroke="#2F78D0" stroke-width="3"/>
+<circle cx="580" cy="693" r="7" fill="#FDF5E1" stroke="#B8860B" stroke-width="3"/>
+<circle cx="20" cy="912" r="7" fill="#E7F0FB" stroke="#2F78D0" stroke-width="3"/>
+<circle cx="580" cy="938" r="7" fill="#FDF5E1" stroke="#B8860B" stroke-width="3"/>
+<circle cx="20" cy="1154" r="7" fill="#E7F0FB" stroke="#2F78D0" stroke-width="3"/>
+<circle cx="580" cy="1180" r="7" fill="#FDF5E1" stroke="#B8860B" stroke-width="3"/>
+<circle cx="20" cy="1466" r="7" fill="#E7F0FB" stroke="#2F78D0" stroke-width="3"/>
+<circle cx="580" cy="1492" r="7" fill="#FDF5E1" stroke="#B8860B" stroke-width="3"/>
+<circle cx="20" cy="1706" r="7" fill="#E7F0FB" stroke="#2F78D0" stroke-width="3"/>
+<circle cx="580" cy="1732" r="7" fill="#FDF5E1" stroke="#B8860B" stroke-width="3"/>
+<rect x="106.0" y="2024.0" width="434.0" height="258.0" rx="16" fill="#E7F0FB" stroke="#1F68B5" stroke-width="2.5"/>
+<text x="323.0" y="2058.0" class="label_b" text-anchor="middle">RESEARCH</text>
+<text x="323.0" y="2094.0" class="h3" text-anchor="middle">Bayesian Optimization Is Rarely</text>
+<text x="323.0" y="2121.0" class="h3" text-anchor="middle">Fully Bayesian (2026)</text>
+<text x="323.0" y="2156.0" class="body" text-anchor="middle">Bayesian optimization through the</text>
+<text x="323.0" y="2180.0" class="body" text-anchor="middle">epistemic architecture: prior context in</text>
+<text x="323.0" y="2204.0" class="body" text-anchor="middle">the model, Informative Covariance</text>
+<text x="323.0" y="2228.0" class="body" text-anchor="middle">Functions generalized, pitfalls of</text>
+<text x="323.0" y="2252.0" class="body" text-anchor="middle">research practice</text>
+<rect x="106.0" y="2306.0" width="434.0" height="234.0" rx="16" fill="#EAF6E6" stroke="#2E8B2E" stroke-width="2.5"/>
+<text x="323.0" y="2340.0" class="label_g" text-anchor="middle">ENGINEERING</text>
+<text x="323.0" y="2376.0" class="h3" text-anchor="middle">Spec-Driven Development with</text>
+<text x="323.0" y="2403.0" class="h3" text-anchor="middle">Human-in-the-Loop Learning</text>
+<text x="323.0" y="2438.0" class="body" text-anchor="middle">Tacit expertise made explicit as</text>
+<text x="323.0" y="2462.0" class="body" text-anchor="middle">principles, procedures and specifications,</text>
+<text x="323.0" y="2486.0" class="body" text-anchor="middle">and expert corrections become guidance and</text>
+<text x="323.0" y="2510.0" class="body" text-anchor="middle">tests</text>
+<path d="M80,1990 L80,2413.0 Q80,2423.0 90,2423.0 L92,2423.0" fill="none" stroke="#5B3E96" stroke-width="2.5" marker-end="url(#ahp)"/>
+<path d="M80,2153.0 L92,2153.0" fill="none" stroke="#5B3E96" stroke-width="2.5" marker-end="url(#ahp)"/>
+<text x="580.0" y="2568.0" class="credit" text-anchor="end">Afonso Eduardo · CC BY 4.0</text>
 </svg>

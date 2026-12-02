@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 1240" width="1400" height="1240" role="img" aria-labelledby="title description">
 <title id="title">Six Stages and Two Threads</title>
-<desc id="description">Six stages: BSc and MSc in Electrical and Computer Engineering, IST, Lisbon · 2009–2015: Signals, information theory and optimization. Quantitative Finance, PASS S.A., Lisbon · 2015–2016: Time series patterns, risk, Kalman filters and Black-Litterman portfolios: investors' prior knowledge in the portfolio. Machine Learning for Biometrics, Instituto de Telecomunicações · 2016–2017: Representations learned from noisy signals. MSc in Artificial Intelligence, Edinburgh · 2017–2018: Formal Bayesian statistics and Machine Learning, internalized. Doctoral Research, Edinburgh · 2019–2023: Sequential decisions under uncertainty: efficient optimization and active learning, informative models and decisions about where to search. Health Insurance Automation, Future Healthcare, Lisbon · since 2024: Production AI, knowledge engineering, audits. Two threads join the stages, reasoning under uncertainty and making use of knowledge, and meet in the Data-to-Wisdom Epistemic Architecture for AI (2026), which leads to the research, Bayesian Optimization Is Rarely Fully Bayesian (2026), and to the engineering, Spec-Driven Development with Human-in-the-Loop Learning.</desc>
+<desc id="description">Six stages: BSc and MSc in Electrical and Computer Engineering, IST, Lisbon · 2009–2015: Systems design, signals, information theory and optimization. Quantitative Finance, PASS S.A., Lisbon · 2015–2016: Time series patterns, risk, Kalman filters and Black-Litterman portfolios: investors' prior knowledge in the portfolio. Machine Learning for Biometrics, Instituto de Telecomunicações · 2016–2017: Representations learned from noisy signals. MSc in Artificial Intelligence, Edinburgh · 2017–2018: Formal Bayesian statistics and Machine Learning, internalized. Doctoral Research, Edinburgh · 2019–2023: Sequential decisions under uncertainty: efficient optimization and active learning, informative models and decisions about where to search. Health Insurance Automation, Future Healthcare, Lisbon · since 2024: Production AI, knowledge engineering, audits. Two threads join the stages, reasoning under uncertainty and making use of knowledge, and meet in the Data-to-Wisdom Epistemic Architecture for AI (2026), which leads to the research, Bayesian Optimization Is Rarely Fully Bayesian (2026), and to the engineering, Spec-Driven Development with Human-in-the-Loop Learning.</desc>
 <defs>
 <marker id="ah" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L10,5 L0,10 z" fill="#8A94A6"/></marker>
 <marker id="ahb" markerWidth="16" markerHeight="16" refX="4" refY="8" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L16,8 L0,16 z" fill="#2F78D0"/></marker>
@@ -34,9 +34,10 @@ text { font-family: Charter, Georgia, serif; fill: #161C2C; }
 <text x="142.5" y="238.0" class="h3" text-anchor="middle">Computer</text>
 <text x="142.5" y="264.0" class="h3" text-anchor="middle">Engineering</text>
 <text x="142.5" y="296.0" class="place" text-anchor="middle">IST, Lisbon · 2009–2015</text>
-<text x="142.5" y="332.0" class="body" text-anchor="middle">Signals, information</text>
-<text x="142.5" y="354.0" class="body" text-anchor="middle">theory and</text>
-<text x="142.5" y="376.0" class="body" text-anchor="middle">optimization</text>
+<text x="142.5" y="332.0" class="body" text-anchor="middle">Systems design,</text>
+<text x="142.5" y="354.0" class="body" text-anchor="middle">signals, information</text>
+<text x="142.5" y="376.0" class="body" text-anchor="middle">theory and</text>
+<text x="142.5" y="398.0" class="body" text-anchor="middle">optimization</text>
 <path d="M248.0,285.0 L259.0,285.0" class="arrow" marker-end="url(#ah)"/>
 <rect x="263.0" y="140.0" width="205.0" height="290.0" rx="16" fill="#FBE9C0" stroke="#D69A1C" stroke-width="2.5"/>
 <circle cx="365.5" cy="140" r="17" fill="#FFFFFF" stroke="#D69A1C" stroke-width="2.5"/>
