@@ -1,0 +1,406 @@
+
+
+<!doctype html>
+<!--
+  Minimal Mistakes Jekyll Theme 4.28.1 by Michael Rose
+  Copyright 2013-2026 Michael Rose - mademistakes.com | @mmistakes
+  Copyright 2024-2026 iBug - ibugone.com | @iBug
+  Free for personal and commercial use under the MIT license
+  https://github.com/mmistakes/minimal-mistakes/blob/master/LICENSE
+-->
+
+<html lang="en" class="no-js" dir="ltr">
+  <head>
+    
+<meta charset="utf-8">
+
+
+<!-- begin _includes/seo.html --><title>Bayesian Optimization Is Rarely Fully Bayesian - Afonso Eduardo</title>
+<meta name="description" content="Afonso Eduardo - Personal Page">
+
+
+  <meta name="author" content="Afonso Eduardo">
+  
+
+
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_US">
+<meta property="og:site_name" content="Afonso Eduardo">
+<meta property="og:title" content="Bayesian Optimization Is Rarely Fully Bayesian">
+<meta property="og:url" content="https://oznof.github.io/posts/bayesian-optimization-is-rarely-fully-bayesian/">
+
+
+  <meta property="og:description" content="Afonso Eduardo - Personal Page">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<link rel="canonical" href="https://oznof.github.io/posts/bayesian-optimization-is-rarely-fully-bayesian/">
+
+
+
+
+
+
+
+  <meta name="google-site-verification" content="zAJ6FKCJvumOi539WBkQmwAHtRty-4n7IlP6aIs571Q" />
+
+
+
+
+
+
+<!-- end _includes/seo.html -->
+
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<script>
+  document.documentElement.className = document.documentElement.className.replace(/\bno-js\b/g, '') + ' js ';
+  
+</script>
+
+<!-- For all browsers -->
+<link rel="stylesheet" href="/assets/css/main.css">
+<link rel="preload" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@latest/css/all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@latest/css/all.min.css"></noscript>
+
+
+
+    <!-- start custom head snippets -->
+<!-- end custom head snippets -->
+
+  </head>
+
+  <body class="layout--single">
+    
+<nav class="skip-links" aria-label="Skip links">
+  <ul>
+    <li><a href="#site-nav" class="screen-reader-shortcut">Skip to primary navigation</a></li>
+    <li><a href="#main" class="screen-reader-shortcut">Skip to content</a></li>
+    <li><a href="#footer" class="screen-reader-shortcut">Skip to footer</a></li>
+  </ul>
+</nav>
+
+    
+
+
+<div class="masthead">
+  <div class="masthead__inner-wrap">
+    <div class="masthead__menu">
+      <nav id="site-nav" class="greedy-nav" aria-label="Primary navigation">
+        
+        <a class="site-title" href="/">
+          Afonso Eduardo
+          
+        </a>
+        <ul class="visible-links"><li class="masthead__menu-item">
+              <a
+                href="/"
+                
+                
+              >Home</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/tacit-lesson/"
+                
+                
+              >The Tacit Lesson</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/works/"
+                
+                
+              >Works</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/posts/"
+                
+                
+              >Posts</a>
+            </li></ul>
+        
+        <button class="greedy-nav__toggle hidden" type="button">
+          <span class="visually-hidden">Toggle menu</span>
+          <div class="navicon"></div>
+        </button>
+        <ul class="hidden-links hidden"></ul>
+      </nav>
+    </div>
+  </div>
+</div>
+
+
+    <div class="initial-content">
+      
+
+
+
+
+
+
+
+<div id="main" role="main">
+  
+
+  <div class="sidebar sticky">
+  
+
+
+
+<div itemscope itemtype="https://schema.org/Person" class="h-card">
+
+  
+    <div class="author__avatar">
+      <a href="https://oznof.github.io/">
+        <img src="/assets/images/afonso-oznof_pf.jpg?v=5505086414" alt="Afonso Eduardo" itemprop="image" class="u-photo">
+      </a>
+    </div>
+  
+
+  <div class="author__content">
+    <h3 class="author__name p-name" itemprop="name">
+      <a class="u-url" rel="me" href="https://oznof.github.io/" itemprop="url">Afonso Eduardo</a>
+    </h3>
+    
+  </div>
+
+  <div class="author__urls-wrapper">
+    <button class="btn btn--inverse">Follow</button>
+    <ul class="author__urls social-icons">
+      
+
+      
+        
+          
+            <li><a href="mailto:aflmeduardo@gmail.com" rel="nofollow noopener noreferrer me"><i class="fas fa-fw fa-envelope-square" aria-hidden="true"></i><span class="label">Email</span></a></li>
+          
+        
+          
+            <li><a href="https://github.com/oznof" rel="nofollow noopener noreferrer me" itemprop="sameAs"><i class="fab fa-fw fa-github" aria-hidden="true"></i><span class="label">GitHub</span></a></li>
+          
+        
+          
+            <li><a href="https://orcid.org/0009-0003-0127-8223" rel="nofollow noopener noreferrer me" itemprop="sameAs"><i class="fab fa-fw fa-orcid" aria-hidden="true"></i><span class="label">ORCID</span></a></li>
+          
+        
+          
+            <li><a href="https://www.linkedin.com/in/afonso-eduardo/" rel="nofollow noopener noreferrer me" itemprop="sameAs"><i class="fab fa-fw fa-linkedin" aria-hidden="true"></i><span class="label">LinkedIn</span></a></li>
+          
+        
+          
+            <li><a href="https://bsky.app/profile/afonso-oznof.bsky.social" rel="nofollow noopener noreferrer me" itemprop="sameAs"><i class="fab fa-fw fa-bluesky" aria-hidden="true"></i><span class="label">Bluesky</span></a></li>
+          
+        
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      <!--
+  <li>
+    <a href="http://link-to-whatever-social-network.com/user/" itemprop="sameAs" rel="nofollow noopener noreferrer me">
+      <i class="fas fa-fw" aria-hidden="true"></i> Custom Social Profile Link
+    </a>
+  </li>
+-->
+    </ul>
+  </div>
+</div>
+
+  
+  
+  </div>
+
+
+
+  <article class="page h-entry" itemscope itemtype="https://schema.org/CreativeWork">
+    <meta itemprop="headline" content="Bayesian Optimization Is Rarely Fully Bayesian">
+    
+    
+    
+
+    <div class="page__inner-wrap">
+      
+        <header>
+          <h1 id="page-title" class="page__title p-name" itemprop="headline">
+            <a href="https://oznof.github.io/posts/bayesian-optimization-is-rarely-fully-bayesian/" itemprop="url">Bayesian Optimization Is Rarely Fully Bayesian
+</a>
+          </h1>
+          
+
+
+
+        </header>
+      
+
+      <section class="page__content e-content" itemprop="text">
+        
+        <p class="publication-meta">Afonso Eduardo · LinkedIn · 12 December 2026</p>
+
+<p><strong>Black box does not mean nothing is known.</strong></p>
+
+<p>In Bayesian optimization, the objective is often called a black box because it has no known formula. A common misconception reads the name as “nothing is known about the objective”. Earlier data, similar problems, experts and cheap proxies usually exist before the first evaluation.</p>
+
+<p>That knowledge matters most where Bayesian optimization is used. Each evaluation can take days or weeks, so the budget is often tens to a few hundred evaluations, and so few cannot locate good solutions alone. The prior has to.</p>
+
+<p>Standard practice leaves it out. The default model has a constant mean and a stationary covariance function, so its prior is the same at every point of the space. It cannot state where the uncertainty is higher before any evaluation, or which regions are more promising: in the Bayesian sense, it is not informative about location. Informative covariance functions, which I proposed with Michael U. Gutmann (2023), encode that knowledge in the prior, where every evaluation revises it by Bayes’ rule. The default procedure also fixes the hyperparameters at point estimates. Bayesian optimization is therefore rarely fully Bayesian.</p>
+
+<p>Research practice adds a second problem: comparisons often look for one winner.</p>
+
+<ul>
+  <li>No optimizer beats another averaged over all problems (Wolpert and Macready, the no free lunch theorems, 1997). Each method has an inductive bias, the assumptions it makes beyond the data, and it wins on the problems that bias fits.</li>
+  <li>Benchmarks chosen to fit a method can decide the result before the runs.</li>
+  <li>Since 2018, studies have alternately found stationary and nonstationary models better. Each tests its own problems with its own settings, so no general claim follows from any of them.</li>
+  <li>Methods that encode different knowledge are often complementary, and can be combined instead of ranked.</li>
+</ul>
+
+<p>The work, then, is to identify the prior context of each problem and encode it in the model, or procedure.</p>
+
+<p><strong>Black box does not mean nothing is known.</strong></p>
+
+<p><img src="/assets/images/posts/bo-epistemic-vs-aleatoric-uncertainty.jpg?v=f40c9ec4dd" alt="Four plots of Gaussian processes in one dimension, before any evaluation (top) and after 19 evaluations, 12 of them in the shaded region R (bottom). Left, larger signal variance in R: the credible interval of the objective is wider in R and narrows after the evaluations. Right, larger noise in R: only the interval of a new observation is wider in R, and it stays wide after the evaluations." /></p>
+
+<p>The image, Figure 4 of the preprint: (a) More uncertainty about the objective in a region R, which evaluations there reduce (epistemic). (b) More noise in R, which evaluations do not reduce (aleatoric).</p>
+
+<p>The preprint covers more than this post:</p>
+
+<ul>
+  <li>A Bayesian epistemic framework, built on the Data-to-Wisdom Epistemic Architecture for AI.</li>
+  <li>An epistemic analysis of the Gaussian process prior.</li>
+  <li>Informative covariance functions extended to anchor sets.</li>
+  <li>Overconfidence of point estimates, and soft deflation.</li>
+  <li>Regret theory against practice.</li>
+  <li>Pitfalls of research practice, each with the practice that avoids it.</li>
+</ul>
+
+<p>The preprint on alphaXiv: <a href="https://www.alphaxiv.org/abs/2611.bayesian-optimization-prior-context-overconfidence">Bayesian Optimization Is Rarely Fully Bayesian: Prior Context, Overconfidence and Pitfalls in Research Practice</a>.</p>
+
+<p>#BayesianOptimization #MachineLearning #BayesianStatistics #GaussianProcesses #Optimization</p>
+
+<p>Posted on <a href="https://www.linkedin.com/feed/update/urn:li:activity:7537477584176185344/">LinkedIn</a> on 12 December 2026. <a href="/posts/">All posts</a>.</p>
+
+        
+      </section>
+
+      <footer class="page__meta">
+        
+        
+
+  
+
+  
+
+
+        
+
+
+
+      </footer>
+
+      
+
+      
+
+
+    </div>
+
+    
+  </article>
+
+  
+  
+</div>
+
+      
+    </div>
+
+    
+
+    <div id="footer" class="page__footer">
+      <footer>
+        <!-- start custom footer snippets -->
+
+<!-- end custom footer snippets -->
+        <div class="page__footer-follow">
+  <ul class="social-icons">
+    
+
+    
+
+    
+  </ul>
+</div>
+      </footer>
+    </div>
+
+    
+
+  <script src="/assets/js/main.min.js"></script>
+
+
+
+
+
+
+
+
+
+
+  </body>
+</html>
