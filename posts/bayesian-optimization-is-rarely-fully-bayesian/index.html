@@ -303,7 +303,7 @@
 
 <p>That knowledge matters most where Bayesian optimization is used. Each evaluation can take days or weeks, so the budget is often tens to a few hundred evaluations, and so few cannot locate good solutions alone. The prior has to.</p>
 
-<p>Standard practice leaves it out. The default model has a constant mean and a stationary covariance function, so its prior is the same at every point of the space. It cannot state where the uncertainty is higher before any evaluation, or which regions are more promising: in the Bayesian sense, it is not informative about location. Informative covariance functions, which I proposed with Michael U. Gutmann (2023), encode that knowledge in the prior, where every evaluation revises it by Bayes’ rule. The default procedure also fixes the hyperparameters at point estimates. Bayesian optimization is therefore rarely fully Bayesian.</p>
+<p>Standard practice leaves it out. The default model has a constant mean and a stationary covariance function, so it gives the objective the same prior distribution at every point of the space. It cannot state where the uncertainty is higher before any evaluation, or which regions are more promising: in the Bayesian sense, it is not informative about location in the search space. Informative covariance functions, which I proposed with Michael U. Gutmann (2023), encode that knowledge in the prior, where every evaluation revises it by Bayes’ rule. The default procedure also fixes the hyperparameters at point estimates. Bayesian optimization is therefore rarely fully Bayesian.</p>
 
 <p>Research practice adds a second problem: comparisons often look for one winner.</p>
 
